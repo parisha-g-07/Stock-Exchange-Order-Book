@@ -1,0 +1,11 @@
+# Compiled executables
+simulator
+simulator.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# VS Code settings
+.vscode/
